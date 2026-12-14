@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|clear",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/tools/status.sh\" --short | jq -Rs '{systemMessage: ., hookSpecificOutput: {hookEventName: \"SessionStart\", additionalContext: .}}' 2>/dev/null || true",
+            "timeout": 15,
+            "statusMessage": "Department status..."
+          }
+        ]
+      }
+    ]
+  }
+}

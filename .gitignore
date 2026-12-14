@@ -1,0 +1,25 @@
+# Secrets: this project holds none and must never hold any (see policies/sensitive-data.md)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.kdbx
+rclone.conf
+
+# Raw reports left by mistake (paste them, redacted, into the ticket files)
+report*.txt
+
+# Caches, environments and temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.cache/
+*.tmp
+*.log
+*.swp
+*~
+.DS_Store
+.claude/settings.local.json
